@@ -48,8 +48,8 @@ dependencies {
     implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:$kotlin_version"
 
 
-    implementation ('com.regula.face:api:8.4.+@aar'){
+    implementation ('com.regula.face:api:8.5.+@aar'){
         transitive = true
     }
-    implementation ('com.regula.face.core:basic:8.4.+@aar')
+    implementation ('com.regula.face.core:basic:8.5.+@aar')
 }
