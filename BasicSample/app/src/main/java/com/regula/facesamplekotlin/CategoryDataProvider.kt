@@ -5,6 +5,7 @@ import com.regula.facesamplekotlin.category.ICategoryItem
 import com.regula.facesamplekotlin.items.basic.DetectFacesRequestItem
 import com.regula.facesamplekotlin.items.basic.FaceImageQualityRequestItem
 import com.regula.facesamplekotlin.items.basic.FaceCaptureDefaultItem
+import com.regula.facesamplekotlin.items.basic.FaceCaptureRejectMultipleFacesItem
 import com.regula.facesamplekotlin.items.basic.LivenessDefaultItem
 import com.regula.facesamplekotlin.items.basic.LivenessPassiveItem
 import com.regula.facesamplekotlin.items.basic.LivenessPassiveWithBlinkItem
@@ -29,6 +30,7 @@ class CategoryDataProvider {
                 MatchFacesRequestItem(),
                 DetectFacesRequestItem(),
                 FaceImageQualityRequestItem(),
+                FaceCaptureRejectMultipleFacesItem(),
                 HeaderItem( "Feature Customization"),
                 LivenessLandscapePortraitItem(p = true, l = false),
                 LivenessLandscapePortraitItem(p = false, l = true),

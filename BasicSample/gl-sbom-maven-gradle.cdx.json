@@ -1,15 +1,15 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.4",
-  "serialNumber": "urn:uuid:5f1e2f62-8f9c-4cc7-9fd5-e917518b6f6c",
+  "serialNumber": "urn:uuid:dd620737-1e52-400d-8594-03d8fc702bfb",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-10-08T09:31:22Z",
+    "timestamp": "2026-12-01T08:59:18Z",
     "tools": [
       {
         "vendor": "GitLab",
         "name": "Gemnasium",
-        "version": "6.6.3"
+        "version": "6.6.9"
       }
     ],
     "authors": [

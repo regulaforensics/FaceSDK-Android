@@ -1,15 +1,15 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.4",
-  "serialNumber": "urn:uuid:57dd7b9c-7c18-47a1-b9a4-169832f40a77",
+  "serialNumber": "urn:uuid:8785d6a4-0ee0-4dcc-909e-2c76d137e5ba",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-10-08T09:31:22Z",
+    "timestamp": "2026-12-01T08:59:18Z",
     "tools": [
       {
         "vendor": "GitLab",
         "name": "Gemnasium",
-        "version": "6.6.3"
+        "version": "6.6.9"
       }
     ],
     "authors": [
@@ -897,10 +897,10 @@
     },
     {
       "name": "com.regula.common/api",
-      "version": "9.9.3986",
-      "purl": "pkg:maven/com.regula.common/api@9.9.3986",
+      "version": "9.10.4213",
+      "purl": "pkg:maven/com.regula.common/api@9.10.4213",
       "type": "library",
-      "bom-ref": "pkg:maven/com.regula.common/api@9.9.3986"
+      "bom-ref": "pkg:maven/com.regula.common/api@9.10.4213"
     },
     {
       "name": "com.regula.face.core/basic",
@@ -925,10 +925,10 @@
     },
     {
       "name": "com.regula.face/api",
-      "version": "8.4.5465",
-      "purl": "pkg:maven/com.regula.face/api@8.4.5465",
+      "version": "8.4.5726",
+      "purl": "pkg:maven/com.regula.face/api@8.4.5726",
       "type": "library",
-      "bom-ref": "pkg:maven/com.regula.face/api@8.4.5465"
+      "bom-ref": "pkg:maven/com.regula.face/api@8.4.5726"
     },
     {
       "name": "com.squareup/javawriter",

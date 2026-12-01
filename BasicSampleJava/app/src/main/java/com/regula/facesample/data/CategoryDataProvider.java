@@ -2,6 +2,7 @@ package com.regula.facesample.data;
 
 import com.regula.facesample.items.ICategoryItem;
 import com.regula.facesample.items.basic.FaceCaptureDefaultItem;
+import com.regula.facesample.items.basic.FaceCaptureRejectMultipleFacesItem;
 import com.regula.facesample.items.basic.LivenessDefaultItem;
 import com.regula.facesample.items.basic.LivenessPassiveItem;
 import com.regula.facesample.items.basic.LivenessPassiveWithBlinkItem;
@@ -52,6 +53,7 @@ public class CategoryDataProvider {
                 new LivenessPassiveWithBlinkItem(),
                 new FaceCaptureDefaultItem(),
                 new MatchFacesRequestItem(),
+                new FaceCaptureRejectMultipleFacesItem(),
                 new HeaderItem() {
                     @Override
                     public String getTitle() {
